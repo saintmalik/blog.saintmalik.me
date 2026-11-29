@@ -765,3 +765,11 @@ article footer b,
     margin-top: 0.6rem;
   }
 }
+
+/* Blog author avatar: Infima sets equal width/height but no object-fit,
+   so a non-square source (e.g. portrait PNG) stretches. Cover + center crop. */
+.avatar__photo {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}

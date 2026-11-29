@@ -9,3 +9,9 @@ Abdulmalik:
     github: saintmalik
   page:
     permalink: '/abdulmalik'
+
+# Personal posts: same person, no job title (empty title override is invalid in Docusaurus Joi).
+AbdulmalikPersonal:
+  name: Abdulmalik
+  url: https://saintmalik.me
+  image_url: 'https://saintmalik.me/assets/abdulmalik.png'
