@@ -45,6 +45,18 @@ Me, Sam, Shalom, Solomon dealt with carrying the coolers where all our chilled d
 
 There were muddy sections, some too waterlogged that we placed planks to cross. We got there and the route there was not smooth, lol, highs and downs. Everyone started the funs, wears changed, people started enjoying the water. Safety tips were read, instructions were given, places to touch and places not to touch. Small chops were shared in between the sessions, drinks handed over, pictures and video memories were being kept. One of us and Solomon, helpful, handled the meal rationing and all. Everyone enjoyed themselves.
 
+<figure style={{ textAlign: "center" }}>
+  <video
+    src="https://media.houseofexplorers.com/events/owuwave/IMG_8496.mp4"
+    controls
+    playsInline
+    style={{ width: "100%", maxWidth: "720px" }}
+  />
+  <figcaption style={{ color: "gray", fontSize: "small" }}>
+    At the falls, still vibing, before we packed up for the walk back.
+  </figcaption>
+</figure>
+
 It was getting dark, knowing that the journey back is long, we halted and coordinated moving back. We started walking back. Our team was at the back since we left last.
 
 Solomon:
