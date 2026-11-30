@@ -105,7 +105,7 @@ She still cannot say whether they saw her or not. Then they came back, picking u
 
 That was when she started coming out of the bush towards the main road. She is also thankful that Solomon was there with her. Maybe, she says, neither of them would be here to tell the story.
 
-All this time, the pressure on me was heavy. There was no network, but somehow I got a call through to the coordinators, and they started mobilising the vigilantes to come in. News of the incident had spread to the front of the group too, and panic broke out. 
+All this time, the pressure on me was heavy. There was no network, but somehow I got a call through to the village leaders, and they started mobilising the vigilantes to come in. News of the incident had spread to the front of the group too, and panic broke out. 
 
 Sarah was very shaken, having experienced it firsthand. She ran and she was breathing heavily. Confidence was the same. The vigilantes joined us along the way. It was a long walk and we were almost out to where we had parked, but the only thing on my mind was leaving that place by all means.
 
@@ -113,7 +113,7 @@ At last, we reached the buses. Our vehicles had been vandalised and some of our 
 
 When we got to the town, the village leaders offered to take us to their local healthcare. We opted for better service instead, and the explorers also wanted to leave that environment for good. So we made the decision to keep going, and we left.
 
-The next two to three hours were a mix of everything. Some people cried, some turned the whole thing into a joke, and some were simply grateful. Dammy slowly recovered from her shock, and so did Confidence. We landed back in Ilorin safely and everyone went off to their last mile. That very night, we checked on everyone to make sure they were home safe and calm. Then we sat down and wrote our lessons learnt.
+The next two to three hours were a mix of everything. Some people cried, some turned the whole thing into a joke, and some were simply grateful. Dammy slowly recovered from her shock, and so did Sarah and Confidence. We landed back in Ilorin safely and everyone went off to their last mile. That very night, we checked on everyone to make sure they were home safe and calm. Then we sat down and wrote our lessons learnt.
 
 Now to the question we know most of you want to ask. Should you go to Owu Waterfalls?
 
