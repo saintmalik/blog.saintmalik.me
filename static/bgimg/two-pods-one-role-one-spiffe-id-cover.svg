@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#FFFCF5"/>
+
+  <!-- Title -->
+  <g fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="60" font-weight="600" letter-spacing="-0.01em">
+    <text x="72" y="116">Two pods, one role,</text>
+    <text x="72" y="188">one SPIFFE ID</text>
+  </g>
+
+  <!-- Caption rule + text -->
+  <line x1="72" y1="640" x2="1208" y2="640" stroke="#111111" stroke-width="1.5"/>
+  <text x="72" y="672" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="0.02em">same role, different identity</text>
+
+  <!-- ========== PODS (left) ========== -->
+  <text x="72" y="344" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.14em">POD A</text>
+  <rect x="72" y="360" width="150" height="76" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+  <text x="147" y="404" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="14">checkout-sa</text>
+
+  <text x="72" y="494" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.14em">POD B</text>
+  <rect x="72" y="510" width="150" height="76" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+  <text x="147" y="554" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="14">reports-sa</text>
+
+  <!-- Pods to role -->
+  <path d="M222 398 L420 450" stroke="#111111" stroke-width="1.75"/>
+  <path d="M222 548 L420 490" stroke="#111111" stroke-width="1.75"/>
+
+  <!-- ========== ROLE (center) ========== -->
+  <text x="480" y="394" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="0.14em">ONE ROLE</text>
+  <rect x="420" y="410" width="120" height="120" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+  <rect x="440" y="430" width="80" height="80" stroke="#111111" stroke-width="1.75" fill="#FFFCF5"/>
+  <text x="480" y="476" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="14">IAM</text>
+
+  <!-- ========== ALLOWED PATH ========== -->
+  <line x1="540" y1="440" x2="992" y2="440" stroke="#111111" stroke-width="1.75"/>
+  <path d="M980 432 L992 440 L980 448" stroke="#111111" stroke-width="1.75" fill="none"/>
+  <text x="760" y="426" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.14em">ALLOWED</text>
+  <text x="760" y="466" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="13">checkout-sa</text>
+
+  <!-- ========== DENIED PATH ========== -->
+  <line x1="540" y1="500" x2="760" y2="500" stroke="#111111" stroke-width="1.75"/>
+  <g stroke="#C45C26" stroke-width="2.5" stroke-linecap="square">
+    <line x1="778" y1="486" x2="806" y2="514"/>
+    <line x1="806" y1="486" x2="778" y2="514"/>
+  </g>
+  <text x="830" y="506" fill="#C45C26" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.02em">AccessDenied</text>
+  <text x="650" y="528" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="13">reports-sa</text>
+
+  <!-- ========== BUCKET (right) ========== -->
+  <g transform="translate(1000, 320)">
+    <text x="80" y="-24" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="0.14em">BUCKET</text>
+    <ellipse cx="80" cy="18" rx="72" ry="20" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+    <path d="M8 18 V152" stroke="#111111" stroke-width="2.25"/>
+    <path d="M152 18 V152" stroke="#111111" stroke-width="2.25"/>
+    <ellipse cx="80" cy="152" rx="72" ry="20" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+    <text x="80" y="100" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="12">orders/</text>
+  </g>
+</svg>

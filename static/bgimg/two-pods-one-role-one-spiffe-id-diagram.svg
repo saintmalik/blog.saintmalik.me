@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-drawn style figure: thin strokes, pale pastel hachure, regular hand font.
+     Font is Virgil when installed. Export used Chalkboard SE Light as a fallback. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <!-- Quiet diagonal hachure fills. Pale tint ground, light lines. -->
+    <pattern id="hBlue" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f3f9ff"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#b4d7f2" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hPeach" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fff8f0"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#f3cfa6" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hGray" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f6f7f8"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cfd4d9" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hMint" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f4fbf4"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#b8e2bd" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hCream" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fffdf2"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#f0e2a0" stroke-width="1.1"/>
+    </pattern>
+
+    <!-- Light wobble so edges look hand-drawn -->
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M2 2 L10 6 L2 10" stroke="#343a40" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M2 2 L10 6 L2 10" stroke="#4f8a5b" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="640" fill="#ffffff"/>
+
+  <!-- ===== Title ===== -->
+  <text x="50" y="72" fill="#1e1e1e" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" font-size="34">Same role, different SPIFFE ID</text>
+  <text x="50" y="108" fill="#868e96" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" font-size="19">the bucket policy checks the ID, not only the role</text>
+
+  <!-- ===== Shapes (wobbled) ===== -->
+  <g filter="url(#rough)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pod A -->
+    <rect x="50" y="230" width="210" height="100" rx="8" fill="url(#hBlue)" stroke="#5a8db8"/>
+    <!-- Pod B -->
+    <rect x="50" y="480" width="210" height="100" rx="8" fill="url(#hPeach)" stroke="#c98f55"/>
+    <!-- Role -->
+    <rect x="350" y="330" width="200" height="150" rx="8" fill="url(#hGray)" stroke="#6c757d"/>
+    <!-- Session A -->
+    <rect x="640" y="230" width="310" height="100" rx="8" fill="url(#hBlue)" stroke="#5a8db8"/>
+    <!-- Session B -->
+    <rect x="640" y="480" width="310" height="100" rx="8" fill="url(#hPeach)" stroke="#c98f55"/>
+    <!-- Policy (top-right corner) -->
+    <rect x="800" y="30" width="430" height="120" rx="8" fill="url(#hCream)" stroke="#b9a34a"/>
+
+    <!-- Bucket -->
+    <path d="M1080 262 V352 A70 18 0 0 0 1220 352 V262" fill="url(#hMint)" stroke="#4f8a5b"/>
+    <ellipse cx="1150" cy="262" rx="70" ry="18" fill="#f4fbf4" stroke="#4f8a5b"/>
+
+    <!-- Arrows: pod to role -->
+    <path d="M260 280 C300 280, 310 360, 348 372" stroke="#343a40" marker-end="url(#arrow)"/>
+    <path d="M260 530 C300 530, 310 450, 348 438" stroke="#343a40" marker-end="url(#arrow)"/>
+    <!-- Arrows: role to sessions -->
+    <path d="M550 372 C590 360, 600 290, 638 280" stroke="#343a40" marker-end="url(#arrow)"/>
+    <path d="M550 438 C590 450, 600 520, 638 530" stroke="#343a40" marker-end="url(#arrow)"/>
+
+    <!-- Session A to bucket: allowed -->
+    <path d="M950 280 H1072" stroke="#4f8a5b" marker-end="url(#arrowGreen)"/>
+    <!-- Session B toward bucket: stops at barrier -->
+    <path d="M950 530 H1034" stroke="#343a40"/>
+    <path d="M1046 504 V556" stroke="#b5575a" stroke-width="1.8" stroke-dasharray="6 5"/>
+    <path d="M1058 504 V556" stroke="#b5575a" stroke-width="1.1" stroke-dasharray="6 5" opacity="0.6"/>
+
+    <!-- Blocked route toward the bucket -->
+    <path d="M1048 502 C1060 450, 1100 400, 1128 374" stroke="#adb5bd" stroke-dasharray="3 6"/>
+
+    <!-- Policy applies to bucket -->
+    <path d="M1150 150 V240" stroke="#9a8f4a" stroke-dasharray="4 5" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- ===== Text ===== -->
+  <g font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" fill="#1e1e1e">
+    <!-- Pod A -->
+    <text x="155" y="270" text-anchor="middle" font-size="24">Pod A</text>
+    <text x="155" y="298" text-anchor="middle" font-size="15" fill="#868e96">service account</text>
+    <text x="155" y="320" text-anchor="middle" font-size="17" font-family="Menlo, Consolas, monospace" fill="#1e1e1e">checkout-sa</text>
+
+    <!-- Pod B -->
+    <text x="155" y="520" text-anchor="middle" font-size="24">Pod B</text>
+    <text x="155" y="548" text-anchor="middle" font-size="15" fill="#868e96">service account</text>
+    <text x="155" y="570" text-anchor="middle" font-size="17" font-family="Menlo, Consolas, monospace" fill="#1e1e1e">reports-sa</text>
+
+    <!-- Role -->
+    <text x="450" y="394" text-anchor="middle" font-size="26">One IAM role</text>
+    <text x="450" y="426" text-anchor="middle" font-size="16" fill="#868e96">shared by both pods</text>
+    <text x="450" y="450" text-anchor="middle" font-size="16" fill="#868e96">same permissions</text>
+
+    <!-- Arrow captions -->
+    <text x="595" y="306" text-anchor="middle" font-size="14" fill="#868e96" transform="rotate(-38 595 306)">adds ID</text>
+    <text x="595" y="512" text-anchor="middle" font-size="14" fill="#868e96" transform="rotate(38 595 512)">adds ID</text>
+
+    <!-- Session A -->
+    <text x="660" y="268" font-size="21">Session for pod A</text>
+    <text x="660" y="294" font-size="15" fill="#868e96">SPIFFE ID in the session</text>
+    <text x="660" y="318" font-size="14" font-family="Menlo, Consolas, monospace">&lt;trust-domain&gt;/.../sa/checkout-sa</text>
+
+    <!-- Session B -->
+    <text x="660" y="518" font-size="21">Session for pod B</text>
+    <text x="660" y="544" font-size="15" fill="#868e96">SPIFFE ID in the session</text>
+    <text x="660" y="568" font-size="14" font-family="Menlo, Consolas, monospace">&lt;trust-domain&gt;/.../sa/reports-sa</text>
+
+    <!-- Policy -->
+    <text x="820" y="62" font-size="21">S3 bucket policy</text>
+    <text x="820" y="92" font-size="15" fill="#868e96">Allow only if</text>
+    <text x="820" y="114" font-size="14" font-family="Menlo, Consolas, monospace">aws:OriginIdentity/Subject</text>
+    <text x="820" y="136" font-size="14" font-family="Menlo, Consolas, monospace">= &lt;trust-domain&gt;/.../sa/checkout-sa</text>
+
+    <!-- Bucket -->
+    <text x="1150" y="318" text-anchor="middle" font-size="19">S3 bucket</text>
+    <text x="1150" y="342" text-anchor="middle" font-size="14" fill="#868e96">objects</text>
+
+    <!-- Result labels -->
+    <text x="1011" y="266" text-anchor="middle" font-size="17" fill="#4f8a5b">allowed</text>
+    <text x="1075" y="526" font-size="22" fill="#b5575a">AccessDenied</text>
+    <text x="1075" y="552" font-size="14" fill="#868e96">ID does not match</text>
+  </g>
+</svg>

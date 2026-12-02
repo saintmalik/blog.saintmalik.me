@@ -3,6 +3,7 @@ slug: two-pods-one-role-one-spiffe-id
 title: "Two pods, one role, one allowed SPIFFE ID"
 authors: Abdulmalik
 date: 2026-12-02
+image: /bgimg/two-pods-one-role-one-spiffe-id-cover.webp
 draft: true
 tags: [ai-security, agents, aws, eks, s3, iam, spiffe, pod-identity, least-privilege, security]
 keywords:
@@ -31,6 +32,7 @@ faq:
 ---
 
 import Giscus from "@giscus/react";
+import Figure from '../src/components/Figure';
 
 Two pods can share one IAM role, and one S3 bucket policy can still allow the first pod and deny the second. The tool is a SPIFFE ID that AWS now adds to the IAM role session on EKS Pod Identity. The bucket policy matches that ID. The role stays the same.
 
@@ -68,6 +70,15 @@ The trust domain in front of that path comes from the provider that you create. 
 The policy below allows one workload to read objects. I wrote it from the shape that AWS shows in the getting-started guide. The ID is a placeholder on purpose. The AWS pages show the trust domain in different ways, for example `111122223333.aws.internal` in one example and `payments-prod.111122223333.aws.internal` in another. I do not copy one of them as fact.
 
 To get the real value, run the workload once. Open the `AssumeRole` event for the role in CloudTrail. The field `userIdentity.onBehalfOf` shows the subject and the issuer. Copy both into the policy.
+
+<Figure>
+<picture>
+  <source type="image/webp" srcSet="/bgimg/two-pods-one-role-one-spiffe-id-diagram.webp" />
+  <source type="image/png" srcSet="/bgimg/two-pods-one-role-one-spiffe-id-diagram.png" />
+  <img src="/bgimg/two-pods-one-role-one-spiffe-id-diagram.png" alt="Hand-drawn diagram titled Same role, different SPIFFE ID. Pod A with service account checkout-sa and pod B with service account reports-sa both use one IAM role. Each pod gets a session with its own SPIFFE ID. The S3 bucket policy allows only the session whose aws:OriginIdentity/Subject matches the checkout-sa ID. Pod A reaches the S3 bucket. Pod B stops at AccessDenied." />
+</picture>
+<p>Both pods use one role. The bucket policy allows only the session with the <code>checkout-sa</code> ID. Pod B gets <code>AccessDenied</code>.</p>
+</Figure>
 
 ```json
 {
