@@ -4,7 +4,6 @@ title: "Two pods, one role, one allowed SPIFFE ID"
 authors: Abdulmalik
 date: 2026-12-02
 image: /bgimg/two-pods-one-role-one-spiffe-id-cover.webp
-draft: true
 tags: [ai-security, agents, aws, eks, s3, iam, spiffe, pod-identity, least-privilege, security]
 keywords:
   - EKS Pod Identity SPIFFE ID
