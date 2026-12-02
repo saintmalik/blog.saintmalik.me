@@ -5,6 +5,7 @@ Site: https://blog.saintmalik.me
 Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 
 ## Priority posts
+- [Two pods, one role, one allowed SPIFFE ID](https://blog.saintmalik.me/two-pods-one-role-one-spiffe-id/): Two EKS pods share one IAM role. An S3 bucket policy allows one SPIFFE ID and denies the other pod. How IAM agent and workload identity (preview) works with Pod Identity, the polic
 - [The Horrors of Owu Waterfalls](https://blog.saintmalik.me/the-horrors-of-owu-waterfall/): A trip to Owu Waterfall that started with games and coolers and ended with masked men, a cutlass, and a hard lesson about security in Kwara.
 - [Three agents, one bucket, three access points](https://blog.saintmalik.me/three-agents-one-bucket-three-access-points/): Shared agent workspace on one S3 bucket. Per-agent S3 Files access points stop Agent B from overwriting Agent As tree on the mount. GetScopedCredentials stops the S3 API bypass. Ar
 - [From STRIDE and ATT&CK to ATLAS, OWASP LLM, and MAESTRO](https://blog.saintmalik.me/from-stride-attack-to-atlas-owasp-llm-maestro/): Same threat modeling session you already run for apps. STRIDE, DREAD, and ATT&CK on cloud and IAM. ATLAS, OWASP LLM Top 10, and MAESTRO when the board has a model pack, RAG, or age
@@ -44,7 +45,6 @@ Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 - [RDS DB Passwordless Authentication on AWS EKS using IAM Role Service Account](https://blog.saintmalik.me/rds-db-passwordless-auth-eks/)
 - [Not enough pod IPs on EKS: secondary CIDR and prefix delegation](https://blog.saintmalik.me/eks-ip-outage/): Fix EKS pod IP exhaustion without tearing down the cluster. Add a secondary VPC CIDR, configure VPC CNI prefix delegation, and keep workloads scheduling when subnets run dry.
 - [Managing multiple EKS clusters access using Private EKS API Endpoint with OpenVPN](https://blog.saintmalik.me/eks-private-apiserver/)
-- [2024 In Review](https://blog.saintmalik.me/2024-in-review/)
 
 ## Notes / docs
 - [Notes](https://blog.saintmalik.me/docs/)
