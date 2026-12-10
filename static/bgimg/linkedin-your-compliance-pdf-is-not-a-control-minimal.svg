@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#FFFCF5"/>
+
+  <!-- Punchy title -->
+  <g fill="#111111" font-family="Helvetica, Arial, sans-serif" font-weight="600" letter-spacing="-0.015em">
+    <text x="72" y="120" font-size="58">Your compliance PDF</text>
+    <text x="72" y="190" font-size="58">is not a control</text>
+  </g>
+
+  <!-- Focal relation: PDF X  vs  fail PR -->
+  <g transform="translate(180, 300)">
+    <text x="70" y="-18" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.14em">PDF</text>
+    <rect x="0" y="0" width="140" height="170" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+    <line x1="18" y1="36" x2="122" y2="36" stroke="#111111" stroke-width="1.5"/>
+    <line x1="18" y1="60" x2="110" y2="60" stroke="#111111" stroke-width="1.5"/>
+    <line x1="18" y1="84" x2="118" y2="84" stroke="#111111" stroke-width="1.5"/>
+    <line x1="18" y1="108" x2="96" y2="108" stroke="#111111" stroke-width="1.5"/>
+    <g stroke="#C45C26" stroke-width="3.5" stroke-linecap="square">
+      <line x1="16" y1="16" x2="124" y2="154"/>
+      <line x1="124" y1="16" x2="16" y2="154"/>
+    </g>
+  </g>
+
+  <!-- arrow -->
+  <line x1="380" y1="385" x2="520" y2="385" stroke="#111111" stroke-width="2"/>
+  <path d="M504 373 L520 385 L504 397" stroke="#111111" stroke-width="2" fill="none"/>
+
+  <g transform="translate(540, 320)">
+    <text x="90" y="-18" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.14em">PROFILE</text>
+    <rect x="0" y="0" width="180" height="130" stroke="#111111" stroke-width="2.25" fill="#FFFCF5"/>
+    <text x="90" y="58" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="16">in git</text>
+    <text x="90" y="88" text-anchor="middle" fill="#868e96" font-family="Helvetica, Arial, sans-serif" font-size="15">Cinc Auditor</text>
+  </g>
+
+  <line x1="720" y1="385" x2="860" y2="385" stroke="#111111" stroke-width="2"/>
+  <path d="M844 373 L860 385 L844 397" stroke="#111111" stroke-width="2" fill="none"/>
+
+  <g transform="translate(880, 300)">
+    <text x="100" y="-18" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="0.14em">CI</text>
+    <rect x="0" y="0" width="200" height="170" stroke="#C45C26" stroke-width="2.75" fill="#FFFCF5"/>
+    <text x="100" y="70" text-anchor="middle" fill="#C45C26" font-family="Menlo, Consolas, monospace" font-size="22">exit 100</text>
+    <text x="100" y="112" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="600">fail PR</text>
+  </g>
+
+  <line x1="72" y1="640" x2="1208" y2="640" stroke="#111111" stroke-width="1.5"/>
+  <text x="72" y="674" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="0.02em">put the control in CI before the next audit</text>
+</svg>

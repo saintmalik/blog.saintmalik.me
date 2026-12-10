@@ -5,6 +5,7 @@ Site: https://blog.saintmalik.me
 Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 
 ## Priority posts
+- [Full Compliance as Code: Cinc Auditor plus an Evidence Gate](https://blog.saintmalik.me/compliance-as-code-with-cinc-auditor/): Build a compliance control plane in git: Cinc Auditor for host facts, sibling CI jobs for app and IdP checks, and evidence-as-code gates for judgment controls. CI fails when probes
 - [Two pods, one role, one allowed SPIFFE ID](https://blog.saintmalik.me/two-pods-one-role-one-spiffe-id/): Two EKS pods share one IAM role. An S3 bucket policy allows one SPIFFE ID and denies the other pod. How IAM agent and workload identity (preview) works with Pod Identity, the polic
 - [The Horrors of Owu Waterfalls](https://blog.saintmalik.me/the-horrors-of-owu-waterfall/): A trip to Owu Waterfall that started with games and coolers and ended with masked men, a cutlass, and a hard lesson about security in Kwara.
 - [Three agents, one bucket, three access points](https://blog.saintmalik.me/three-agents-one-bucket-three-access-points/): Shared agent workspace on one S3 bucket. Per-agent S3 Files access points stop Agent B from overwriting Agent As tree on the mount. GetScopedCredentials stops the S3 API bypass. Ar
@@ -44,7 +45,6 @@ Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 - [Optimizing Semantic Remediation, Using LLMs and Deterministic Caching to Scale SAST Analysis](https://blog.saintmalik.me/sast-recommendations-with-llm/): Scale SAST remediation with an LLM writing guidance on top of deterministic scanner findings, plus caching so repeated rule hits do not burn tokens twice.
 - [RDS DB Passwordless Authentication on AWS EKS using IAM Role Service Account](https://blog.saintmalik.me/rds-db-passwordless-auth-eks/)
 - [Not enough pod IPs on EKS: secondary CIDR and prefix delegation](https://blog.saintmalik.me/eks-ip-outage/): Fix EKS pod IP exhaustion without tearing down the cluster. Add a secondary VPC CIDR, configure VPC CNI prefix delegation, and keep workloads scheduling when subnets run dry.
-- [Managing multiple EKS clusters access using Private EKS API Endpoint with OpenVPN](https://blog.saintmalik.me/eks-private-apiserver/)
 
 ## Notes / docs
 - [Notes](https://blog.saintmalik.me/docs/)

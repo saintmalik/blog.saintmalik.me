@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-drawn style: thin strokes, quiet pastel hachure. Virgil when installed. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" fill="none">
+  <defs>
+    <pattern id="hGray" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f6f7f8"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cfd4d9" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hPeach" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fff8f0"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#f3cfa6" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hMint" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f4fbf4"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#b8e2bd" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hBlue" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f3f9ff"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#b4d7f2" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="hCream" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#fffdf2"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#f0e2a0" stroke-width="1.1"/>
+    </pattern>
+    <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="11" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M2 2 L10 6 L2 10" stroke="#343a40" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M2 2 L10 6 L2 10" stroke="#b5575a" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="640" fill="#ffffff"/>
+
+  <text x="48" y="56" fill="#1e1e1e" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" font-size="32">PDF loop vs control in CI</text>
+  <text x="48" y="90" fill="#868e96" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" font-size="18">the miss fails the PR before the audit finds it</text>
+
+  <!-- column labels -->
+  <text x="280" y="140" text-anchor="middle" fill="#868e96" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-size="16">before</text>
+  <text x="960" y="140" text-anchor="middle" fill="#868e96" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-size="16">after</text>
+
+  <g filter="url(#rough)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- BEFORE column -->
+    <rect x="48" y="170" width="160" height="88" rx="8" fill="url(#hGray)" stroke="#6c757d"/>
+    <rect x="248" y="170" width="160" height="88" rx="8" fill="url(#hPeach)" stroke="#c98f55"/>
+    <rect x="448" y="170" width="180" height="88" rx="8" fill="url(#hCream)" stroke="#b9a34a"/>
+
+    <path d="M208 214 H246" stroke="#343a40" marker-end="url(#arrow)"/>
+    <path d="M408 214 H446" stroke="#343a40" marker-end="url(#arrow)"/>
+
+    <!-- loop back dashed -->
+    <path d="M538 258 C538 330, 128 330, 128 258" stroke="#adb5bd" stroke-dasharray="5 6" fill="none" marker-end="url(#arrow)"/>
+
+    <!-- AFTER column -->
+    <rect x="720" y="170" width="150" height="88" rx="8" fill="url(#hBlue)" stroke="#5a8db8"/>
+    <rect x="910" y="170" width="150" height="88" rx="8" fill="url(#hMint)" stroke="#4f8a5b"/>
+    <rect x="1100" y="160" width="130" height="108" rx="8" fill="url(#hPeach)" stroke="#b5575a"/>
+
+    <path d="M870 214 H908" stroke="#343a40" marker-end="url(#arrow)"/>
+    <path d="M1060 214 H1098" stroke="#b5575a" marker-end="url(#arrowRed)"/>
+
+    <!-- vertical divider -->
+    <path d="M660 150 V560" stroke="#dee2e6" stroke-width="1.2" stroke-dasharray="4 8"/>
+  </g>
+
+  <g font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-weight="300" fill="#1e1e1e">
+    <text x="128" y="210" text-anchor="middle" font-size="22">PDF</text>
+    <text x="128" y="236" text-anchor="middle" font-size="14" fill="#868e96">rule on paper</text>
+
+    <text x="328" y="210" text-anchor="middle" font-size="22">ticket</text>
+    <text x="328" y="236" text-anchor="middle" font-size="14" fill="#868e96">evidence park</text>
+
+    <text x="538" y="210" text-anchor="middle" font-size="20">next audit</text>
+    <text x="538" y="236" text-anchor="middle" font-size="14" fill="#b5575a">starts from zero</text>
+
+    <text x="360" y="360" text-anchor="middle" font-size="15" fill="#868e96">loop forever</text>
+
+    <text x="795" y="210" text-anchor="middle" font-size="20">profile</text>
+    <text x="795" y="236" text-anchor="middle" font-size="14" fill="#868e96">in git</text>
+
+    <text x="985" y="205" text-anchor="middle" font-size="18">Cinc Auditor</text>
+    <text x="985" y="230" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="14">exec</text>
+    <text x="985" y="250" text-anchor="middle" font-size="14" fill="#868e96">host facts</text>
+
+    <text x="1165" y="205" text-anchor="middle" font-size="18">exit 100</text>
+    <text x="1165" y="232" text-anchor="middle" font-size="20" fill="#b5575a">fail PR</text>
+    <text x="1165" y="256" text-anchor="middle" font-size="14" fill="#868e96">GHA gate</text>
+  </g>
+
+  <!-- bottom note -->
+  <text x="48" y="520" fill="#1e1e1e" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-size="20">One spine: install Auditor, run one profile, fail the job on exit 100.</text>
+  <text x="48" y="556" fill="#868e96" font-family="Virgil, 'Chalkboard SE', 'Marker Felt', cursive" font-size="17">Add HTTP checks and evidence age gates after that path is green.</text>
+</svg>
