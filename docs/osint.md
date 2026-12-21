@@ -101,7 +101,7 @@ Twitter Advanced Search - [https://twitter.com/search-advanced](https://twitter
 
 [https://twitter.com/MattNavarra/status/1447556138145394692?s=20](https://twitter.com/MattNavarra/status/1447556138145394692?s=20)
 
-Social Bearing - https://socialbearing.com/
+twtData Twitter Bot Checker - https://twtdata.com/bot-detector/
 
 Twitonomy - https://www.twitonomy.com/
 
