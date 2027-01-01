@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Isolate the untrusted tree, then check scripts</title>
+  <desc id="desc">The untrusted tree runs in an isolated environment with no standing GitHub access. The laptop stays out. A pre-run check rejects an unexpected init file and a node init prefix.</desc>
+  <defs>
+    <pattern id="h-mint" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#f0faf0"/>
+      <path d="M0 0 V10" stroke="#d3f9d8" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-gray" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#f1f3f5"/>
+      <path d="M0 0 V10" stroke="#ced4da" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-peach" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff4e6"/>
+      <path d="M0 0 V10" stroke="#ffd8a8" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-cream" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff7e6"/>
+      <path d="M0 0 V10" stroke="#fff3bf" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="48" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="30" fill="#1e1e1e">Isolate the tree. Then check the scripts.</text>
+  <text x="640" y="78" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#868e96">The first hop never belongs on the laptop.</text>
+
+  <rect x="48" y="120" width="560" height="430" rx="16" fill="url(#h-mint)" stroke="#2f9e44" stroke-width="1.6"/>
+  <text x="328" y="162" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="20" fill="#2b8a3e">Isolated environment</text>
+  <text x="328" y="190" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">ephemeral. no standing GitHub access</text>
+
+  <rect x="88" y="220" width="220" height="140" rx="12" fill="url(#h-cream)" stroke="#f08c00" stroke-width="1.5"/>
+  <text x="198" y="268" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">untrusted tree</text>
+  <text x="198" y="298" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">clone stays here</text>
+  <text x="198" y="322" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">scripts wait</text>
+
+  <path d="M308 290 H348" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+  <path d="M340 284 L348 290 L340 296" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+
+  <rect x="348" y="220" width="220" height="140" rx="12" fill="url(#h-peach)" stroke="#e67700" stroke-width="1.5"/>
+  <text x="458" y="262" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">pre-run check</text>
+  <text x="458" y="292" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">read package.json</text>
+  <text x="458" y="316" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">before npm start</text>
+
+  <text x="88" y="400" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#1e1e1e">Reject</text>
+  <text x="88" y="430" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#c92a2a">· an unexpected init file</text>
+  <text x="88" y="456" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#c92a2a">· a node init &amp;&amp; prefix</text>
+  <text x="88" y="482" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">· the same check before CI</text>
+  <text x="88" y="520" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">If the check fails, do not run start, build, or dev.</text>
+
+  <line x1="640" y1="130" x2="640" y2="540" stroke="#e03131" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="640" y="112" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#e03131" font-style="italic">stays out</text>
+
+  <rect x="672" y="120" width="560" height="430" rx="16" fill="url(#h-gray)" stroke="#868e96" stroke-width="1.6"/>
+  <text x="952" y="162" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="20" fill="#343a40">Laptop</text>
+  <text x="952" y="190" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">tokens, keys, sessions, vault</text>
+
+  <rect x="792" y="230" width="320" height="150" rx="12" fill="#ffffff" stroke="#495057" stroke-width="1.5"/>
+  <rect x="812" y="250" width="280" height="90" rx="6" fill="url(#h-gray)" stroke="#868e96" stroke-width="1.3"/>
+  <rect x="772" y="380" width="360" height="18" rx="4" fill="#ffffff" stroke="#495057" stroke-width="1.4"/>
+  <text x="952" y="430" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#1e1e1e">does not clone the untrusted tree</text>
+  <text x="952" y="458" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#1e1e1e">does not run its npm scripts</text>
+  <text x="952" y="500" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">Later-hop gates still matter. They are not this stop.</text>
+
+  <text x="640" y="600" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#495057">Keep untrusted work in the isolated box. Run the build only after the check accepts the scripts.</text>
+  <text x="640" y="632" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">GitHub gates never see the first run. This path is the full stop.</text>
+</svg>

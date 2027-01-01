@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">The first hop is the place to stop</title>
+  <desc id="desc">A quiet marker moves from clone to npm start, then stops at node init. It does not continue to later hops.</desc>
+  <style>
+    .step { fill: #f8f9fa; stroke: #495057; stroke-width: 1.4; }
+    .stop { fill: #fff5f5; stroke: #e03131; stroke-width: 1.5; }
+    .label { font-family: "Chalkboard SE", "Comic Sans MS", cursive; fill: #1e1e1e; font-size: 15px; }
+    .mute { font-family: "Chalkboard SE", "Comic Sans MS", cursive; fill: #868e96; font-size: 12px; }
+    .dot { fill: #1e1e1e; }
+    @media (prefers-reduced-motion: no-preference) {
+      .dot {
+        animation: hop 4.8s ease-in-out infinite;
+      }
+    }
+    @keyframes hop {
+      0% { transform: translateX(0); }
+      28% { transform: translateX(210px); }
+      55% { transform: translateX(430px); }
+      70%, 100% { transform: translateX(430px); }
+    }
+  </style>
+  <rect width="960" height="220" fill="#ffffff"/>
+  <text x="480" y="32" text-anchor="middle" class="label">The marker stops at the first run</text>
+  <rect class="step" x="40" y="78" width="150" height="64" rx="10"/>
+  <text class="label" x="115" y="116" text-anchor="middle">clone</text>
+  <rect class="step" x="250" y="78" width="150" height="64" rx="10"/>
+  <text class="label" x="325" y="116" text-anchor="middle">npm start</text>
+  <rect class="stop" x="460" y="78" width="150" height="64" rx="10"/>
+  <text class="label" x="535" y="116" text-anchor="middle">node init</text>
+  <line x1="640" y1="70" x2="640" y2="150" stroke="#e03131" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="656" y="108" class="mute" fill="#e03131">stops here</text>
+  <rect class="step" x="760" y="78" width="160" height="64" rx="10" opacity="0.45"/>
+  <text class="mute" x="840" y="116" text-anchor="middle">later hops</text>
+  <circle class="dot" cx="115" cy="168" r="6"/>
+  <text x="480" y="204" text-anchor="middle" class="mute">If motion is off, the red box is still the stop.</text>
+</svg>

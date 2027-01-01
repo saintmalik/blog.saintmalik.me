@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="780" viewBox="0 0 1280 780" role="img" aria-labelledby="title desc">
+  <title id="title">Kill chain and the first hop to stop</title>
+  <desc id="desc">A clone runs npm start, build, or dev. That runs node init. Later hops hook tools, steal a GitHub session, force-push a twin merge, and wait for the next clone. Isolation stops the chain at the first run.</desc>
+  <defs>
+    <pattern id="h-gray" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#f1f3f5"/>
+      <path d="M0 0 V10" stroke="#ced4da" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-blue" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#eef7ff"/>
+      <path d="M0 0 V10" stroke="#d0ebff" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-mint" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#f0faf0"/>
+      <path d="M0 0 V10" stroke="#d3f9d8" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-peach" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff4e6"/>
+      <path d="M0 0 V10" stroke="#ffd8a8" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-cream" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff7e6"/>
+      <path d="M0 0 V10" stroke="#fff3bf" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-red" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff5f5"/>
+      <path d="M0 0 V10" stroke="#ffe3e3" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="780" fill="#ffffff"/>
+  <text x="640" y="48" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="30" fill="#1e1e1e">Stop the chain at the first hop</text>
+  <text x="640" y="78" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#868e96">GitHub never sees this run. Later hops start after the tree already executed.</text>
+
+  <!-- Row 1: first hops -->
+  <g>
+    <rect x="36" y="130" width="168" height="118" rx="14" fill="url(#h-blue)" stroke="#4dabf7" stroke-width="1.6"/>
+    <text x="52" y="162" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">1</text>
+    <text x="120" y="178" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="20" fill="#1e1e1e">clone</text>
+    <text x="120" y="208" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">the tree lands</text>
+  </g>
+  <path d="M204 189 H248" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+  <path d="M240 183 L248 189 L240 195" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+
+  <g>
+    <rect x="248" y="130" width="188" height="118" rx="14" fill="url(#h-cream)" stroke="#f08c00" stroke-width="1.6"/>
+    <text x="264" y="162" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">2</text>
+    <text x="342" y="176" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="18" fill="#1e1e1e">npm start</text>
+    <text x="342" y="200" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">build or dev</text>
+  </g>
+  <path d="M436 189 H480" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+  <path d="M472 183 L480 189 L472 195" stroke="#1e1e1e" stroke-width="1.5" fill="none"/>
+
+  <g>
+    <rect x="480" y="130" width="188" height="118" rx="14" fill="url(#h-peach)" stroke="#e67700" stroke-width="1.6"/>
+    <text x="496" y="162" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">3</text>
+    <text x="574" y="176" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="18" fill="#1e1e1e">node init</text>
+    <text x="574" y="200" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#495057">first execution</text>
+  </g>
+
+  <!-- Stop boundary -->
+  <line x1="690" y1="118" x2="690" y2="268" stroke="#e03131" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="704" y="148" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#e03131" font-style="italic">stops here</text>
+  <text x="704" y="170" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#e03131">isolate the tree</text>
+  <text x="704" y="190" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#e03131">reject unexpected init</text>
+
+  <!-- Later hops, muted -->
+  <g>
+    <rect x="36" y="360" width="200" height="118" rx="14" fill="url(#h-gray)" stroke="#868e96" stroke-width="1.6"/>
+    <text x="52" y="392" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">4</text>
+    <text x="136" y="412" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="18" fill="#1e1e1e">hook npm</text>
+    <text x="136" y="436" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">and the editor</text>
+  </g>
+  <path d="M236 419 H278" stroke="#868e96" stroke-width="1.5" fill="none"/>
+  <path d="M270 413 L278 419 L270 425" stroke="#868e96" stroke-width="1.5" fill="none"/>
+
+  <g>
+    <rect x="278" y="360" width="210" height="118" rx="14" fill="url(#h-gray)" stroke="#868e96" stroke-width="1.6"/>
+    <text x="294" y="392" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">5</text>
+    <text x="383" y="412" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="17" fill="#1e1e1e">stolen GitHub</text>
+    <text x="383" y="436" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">session</text>
+  </g>
+  <path d="M488 419 H530" stroke="#868e96" stroke-width="1.5" fill="none"/>
+  <path d="M522 413 L530 419 L522 425" stroke="#868e96" stroke-width="1.5" fill="none"/>
+
+  <g>
+    <rect x="530" y="360" width="230" height="118" rx="14" fill="url(#h-red)" stroke="#fa5252" stroke-width="1.6"/>
+    <text x="546" y="392" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">6</text>
+    <text x="645" y="412" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="17" fill="#1e1e1e">twin merge</text>
+    <text x="645" y="436" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">force-push</text>
+  </g>
+  <path d="M760 419 H802" stroke="#868e96" stroke-width="1.5" fill="none"/>
+  <path d="M794 413 L802 419 L794 425" stroke="#868e96" stroke-width="1.5" fill="none"/>
+
+  <g>
+    <rect x="802" y="360" width="200" height="118" rx="14" fill="url(#h-mint)" stroke="#69db7c" stroke-width="1.6"/>
+    <text x="818" y="392" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">7</text>
+    <text x="902" y="412" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="18" fill="#1e1e1e">next clone</text>
+    <text x="902" y="436" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#495057">the hop repeats</text>
+  </g>
+
+  <path d="M574 248 C574 300, 136 300, 136 360" stroke="#adb5bd" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+  <text x="360" y="318" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#868e96">if the first hop runs, the later hops follow</text>
+
+  <rect x="1040" y="150" width="204" height="200" rx="14" fill="url(#h-mint)" stroke="#2f9e44" stroke-width="1.6"/>
+  <text x="1142" y="196" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#2b8a3e">the stop</text>
+  <text x="1060" y="236" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#1e1e1e">· untrusted tree</text>
+  <text x="1060" y="262" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#1e1e1e">· isolated run</text>
+  <text x="1060" y="288" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#1e1e1e">· no standing</text>
+  <text x="1074" y="308" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="13" fill="#1e1e1e">GitHub access</text>
+
+  <text x="640" y="560" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#495057">Branch protection and signed commits sit on hops 5 and 6. They do not stop hop 3.</text>
+  <text x="640" y="590" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#868e96">Keep the laptop out of hops 1 to 3.</text>
+</svg>

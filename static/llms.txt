@@ -5,6 +5,7 @@ Site: https://blog.saintmalik.me
 Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 
 ## Priority posts
+- [A10 malware in the developer tree: a supply-chain incident I responded to](https://blog.saintmalik.me/inside-a10-developer-supply-chain-malware-in-real-time/): An A10 loader ran from a repo init script, hooked npm and the developer editor, stole GitHub access, and force-pushed itself into other repos. Cleanup needed a history rewrite, PR-
 - [2026 In Review](https://blog.saintmalik.me/2026-in-review/)
 - [Your compliance PDF is not a control](https://blog.saintmalik.me/your-compliance-pdf-is-not-a-control/): Compliance was never easy to automate. Put a real control in CI with Cinc Auditor, fail the PR on exit 100, then add evidence age checks for the reviews a scanner cannot invent.
 - [Two pods, one role, one allowed SPIFFE ID](https://blog.saintmalik.me/two-pods-one-role-one-spiffe-id/): Two EKS pods share one IAM role. An S3 bucket policy allows one SPIFFE ID and denies the other pod. How IAM agent and workload identity (preview) works with Pod Identity, the polic
@@ -44,7 +45,6 @@ Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 - [Ephemeral Resources and the End of Secrets in State Files](https://blog.saintmalik.me/opentofu-ephemeral-resources/): OpenTofu 1.11 introduces ephemeral resources that keep secrets out of state files forever. Learn about this game-changing feature.
 - [Manage Helm secrets in ArgoCD without plaintext in Git](https://blog.saintmalik.me/helm-argocd-secret-management/): Dynamic secret injection for Helm charts deployed by ArgoCD. Companion to the ArgoCD Terraform install and multi-cluster posts.
 - [Optimizing Semantic Remediation, Using LLMs and Deterministic Caching to Scale SAST Analysis](https://blog.saintmalik.me/sast-recommendations-with-llm/): Scale SAST remediation with an LLM writing guidance on top of deterministic scanner findings, plus caching so repeated rule hits do not burn tokens twice.
-- [RDS DB Passwordless Authentication on AWS EKS using IAM Role Service Account](https://blog.saintmalik.me/rds-db-passwordless-auth-eks/)
 
 ## Notes / docs
 - [Notes](https://blog.saintmalik.me/docs/)

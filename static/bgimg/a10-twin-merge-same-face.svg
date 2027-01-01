@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Twin merge: same face, different commit</title>
+  <desc id="desc">Two merge commits share parents, author, author date, and message. The later commit has a new SHA, a different committer, extra files, and no GitHub signature.</desc>
+  <defs>
+    <pattern id="h-blue" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#eef7ff"/>
+      <path d="M0 0 V10" stroke="#d0ebff" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-peach" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#fff4e6"/>
+      <path d="M0 0 V10" stroke="#ffd8a8" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="h-gray" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <rect width="10" height="10" fill="#f1f3f5"/>
+      <path d="M0 0 V10" stroke="#ced4da" stroke-width="1.1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+  <text x="640" y="48" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="30" fill="#1e1e1e">Same face. Different commit.</text>
+  <text x="640" y="78" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#868e96">GitHub shows the author name and the author date. The rewrite copies that look.</text>
+
+  <rect x="48" y="120" width="540" height="470" rx="16" fill="url(#h-blue)" stroke="#4dabf7" stroke-width="1.6"/>
+  <text x="318" y="162" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="20" fill="#1864ab">Reviewed merge</text>
+  <text x="318" y="190" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">what the pull request left on the branch</text>
+
+  <text x="88" y="240" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">parents     same two parents</text>
+  <text x="88" y="276" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">author      the person who merged</text>
+  <text x="88" y="312" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">author date the merge clock time</text>
+  <text x="88" y="348" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">message     Merge pull request</text>
+  <text x="88" y="400" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#495057">committer   GitHub</text>
+  <text x="88" y="436" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#495057">SHA         the reviewed tip</text>
+  <text x="88" y="472" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#495057">diff        the files in the PR</text>
+  <text x="88" y="508" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#495057">signature   GitHub signed it</text>
+  <text x="88" y="556" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">A reader who stops at the face sees this merge.</text>
+
+  <rect x="692" y="120" width="540" height="470" rx="16" fill="url(#h-peach)" stroke="#e67700" stroke-width="1.6"/>
+  <text x="962" y="162" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="20" fill="#d9480f">Later twin merge</text>
+  <text x="962" y="190" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">force-pushed after the review</text>
+
+  <text x="732" y="240" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">parents     same two parents</text>
+  <text x="732" y="276" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">author      the person who merged</text>
+  <text x="732" y="312" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">author date the merge clock time</text>
+  <text x="732" y="348" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#1e1e1e">message     Merge pull request</text>
+  <text x="732" y="400" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#c92a2a">committer   not GitHub</text>
+  <text x="732" y="436" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#c92a2a">SHA         a new object</text>
+  <text x="732" y="472" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#c92a2a">diff        extra files, larger than the PR</text>
+  <text x="732" y="508" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="16" fill="#c92a2a">signature   gone</text>
+  <text x="732" y="556" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">The tell is committer, SHA, and the extra files.</text>
+
+  <text x="640" y="640" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="15" fill="#495057">Diff the recorded merge SHA against the branch head. Do not trust the face alone.</text>
+  <text x="640" y="672" text-anchor="middle" font-family="Chalkboard SE, Comic Sans MS, cursive" font-size="14" fill="#868e96">This hunt finds the rewrite after the fact. It does not stop the first laptop run.</text>
+</svg>

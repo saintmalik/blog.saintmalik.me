@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F4F6F5"/>
+
+  <!-- UNTRUSTED TREE -->
+  <g transform="translate(148, 228)">
+    <text x="92" y="-22" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.16em">SUPPLY CHAIN</text>
+    <rect x="0" y="0" width="184" height="228" stroke="#111111" stroke-width="1.75" fill="#F4F6F5"/>
+    <path d="M28 36 H92 L112 56 V196 H28 Z" stroke="#111111" stroke-width="1.5" fill="none"/>
+    <path d="M92 36 V56 H112" stroke="#111111" stroke-width="1.5" fill="none"/>
+    <line x1="44" y1="92" x2="96" y2="92" stroke="#111111" stroke-width="1.25"/>
+    <line x1="44" y1="112" x2="88" y2="112" stroke="#111111" stroke-width="1.25"/>
+    <line x1="44" y1="132" x2="100" y2="132" stroke="#111111" stroke-width="1.25"/>
+    <text x="92" y="252" text-anchor="middle" fill="#111111" font-family="Menlo, Consolas, monospace" font-size="12">npm scripts</text>
+  </g>
+
+  <!-- Stop gate: the one accent -->
+  <g transform="translate(560, 248)">
+    <line x1="80" y1="0" x2="80" y2="188" stroke="#C45C26" stroke-width="2.25"/>
+    <rect x="52" y="78" width="56" height="32" fill="#F4F6F5"/>
+    <text x="80" y="99" text-anchor="middle" fill="#C45C26" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.18em">STOP</text>
+  </g>
+
+  <!-- LAPTOP -->
+  <g transform="translate(900, 248)">
+    <text x="110" y="-42" text-anchor="middle" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="0.16em">LAPTOP</text>
+    <rect x="28" y="0" width="164" height="108" stroke="#111111" stroke-width="1.75" fill="#F4F6F5"/>
+    <rect x="40" y="12" width="140" height="84" stroke="#111111" stroke-width="1.25" fill="none"/>
+    <rect x="8" y="108" width="204" height="14" stroke="#111111" stroke-width="1.75" fill="#F4F6F5"/>
+    <line x1="92" y1="115" x2="128" y2="115" stroke="#111111" stroke-width="1.25"/>
+  </g>
+
+  <line x1="72" y1="640" x2="1208" y2="640" stroke="#111111" stroke-width="1.5"/>
+  <text x="72" y="674" fill="#111111" font-family="Helvetica, Arial, sans-serif" font-size="22" letter-spacing="0.02em">keep supply-chain npm scripts off the laptop</text>
+</svg>
