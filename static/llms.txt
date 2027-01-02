@@ -5,6 +5,7 @@ Site: https://blog.saintmalik.me
 Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 
 ## Priority posts
+- [I moved NGX stock and Mutual Funds tracker off the public internet](https://blog.saintmalik.me/local-first-no-endpoint-online/): I distrusted a public URL guarding my holdings, so I moved my portfolio tracker from a Cloudflare Worker PWA into a local Flutter app on my mobile phone. I pull NGX stocks and mutu
 - [A10 malware in the developer tree: a supply-chain incident I responded to](https://blog.saintmalik.me/inside-a10-developer-supply-chain-malware-in-real-time/): An A10 loader ran from a repo init script, hooked npm and the developer editor, stole GitHub access, and force-pushed itself into other repos. ThreatMind flagged remote and externa
 - [2026 In Review](https://blog.saintmalik.me/2026-in-review/)
 - [Your compliance PDF is not a control](https://blog.saintmalik.me/your-compliance-pdf-is-not-a-control/): Compliance was never easy to automate. Put a real control in CI with Cinc Auditor, fail the PR on exit 100, then add evidence age checks for the reviews a scanner cannot invent.
@@ -44,7 +45,6 @@ Author: Abdulmalik (AppSec Engineer) - https://saintmalik.me
 - [Self-Healing HashiCorp Vault on Kubernetes: Helmization & Auto-Restore](https://blog.saintmalik.me/vault-self-healing-kubernetes/): Moving Vault to a GitOps flow is great, but what happens when you lose your data? Learn how to build a self-healing Vault cluster that restores itself from S3.
 - [Ephemeral Resources and the End of Secrets in State Files](https://blog.saintmalik.me/opentofu-ephemeral-resources/): OpenTofu 1.11 introduces ephemeral resources that keep secrets out of state files forever. Learn about this game-changing feature.
 - [Manage Helm secrets in ArgoCD without plaintext in Git](https://blog.saintmalik.me/helm-argocd-secret-management/): Dynamic secret injection for Helm charts deployed by ArgoCD. Companion to the ArgoCD Terraform install and multi-cluster posts.
-- [Optimizing Semantic Remediation, Using LLMs and Deterministic Caching to Scale SAST Analysis](https://blog.saintmalik.me/sast-recommendations-with-llm/): Scale SAST remediation with an LLM writing guidance on top of deterministic scanner findings, plus caching so repeated rule hits do not burn tokens twice.
 
 ## Notes / docs
 - [Notes](https://blog.saintmalik.me/docs/)
